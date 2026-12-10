@@ -24,4 +24,4 @@ The analysis reveals that vehicle age, diesel engines, truck body styles, 8-cyli
 Interpreting this information the company can adjust their marketting strategies or inventory to reflect this findings. Specifically, they can prioritize certain features of their inventory and market specific conditions over others. For example, since the age of the vehicle has a strong influence on the price of a used car, the company can modify how they get their inventory and prioritize newer cars over old ones. 
 Additionally, they can use the Lasso model to enter in a car's information to get an estimate for what price they should try and sell the car for. In future cycles, the model can reduce the number of features according to the list of coefficients to make usage simpler for the company.
 
-Link to Notebook: http://localhost:8888/notebooks/Berkeley/assignment11_1/prompt_II.ipynb
+Link to Notebook: https://github.com/divya-manirajan/Required-Assignment-11.1/blob/main/prompt_II.ipynb
